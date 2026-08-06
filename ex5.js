@@ -1,0 +1,1 @@
+//eu tentei realizar esse exercicio, mas não entendi o que aconteceu quando executei os comando disponiveis no Notion
